@@ -11,12 +11,12 @@ O objetivo deste repositório é consolidar os fundamentos da Lógica de Program
 
 ##  Curadoria de Fontes
 Foram selecionadas 6 fontes de referência no ensino de tecnologia no Brasil para alimentar o NotebookLM:
-1. Alura| Cursos Online de Tecnologia
-2. DevAprender | Curso Lógica de Programação (YouTube)
-3. DevMedia | Método Aprenda a Programar de Verdade
-4. TreinaWeb| Escola online para desenvolvedores
-5. HostGator/Hospedagem de Sites | Artigos e guias técnicos sobre infraestrutura e web
-6. Canal Stack/YouTube | Discussões sobre metodologias de estudo em programação
+1. **Alura** | Cursos Online de Tecnologia - https://alura.com.br
+2. DevAprender | Curso Lógica de Programação (YouTube)-https://www.youtube.com/watch?v=epf-WQdVis0
+3. DevMedia | Método Aprenda a Programar de Verdade-https://devmedia.com.br
+4. TreinaWeb| Escola online para desenvolvedores-https://treinaweb.com.br
+5. HostGator/Hospedagem de Sites | Artigos e guias técnicos sobre infraestrutura e web - https://hostgator.com.br
+6. Canal Stack/YouTube | Discussões sobre metodologias de estudo em programação - https://www.youtube.com/watch?v=wL3Sy4LwgoQ&t=3s
 
 ---
 
@@ -24,14 +24,9 @@ Foram selecionadas 6 fontes de referência no ensino de tecnologia no Brasil par
 Para extrair o melhor conhecimento do NotebookLM, foram estruturados os seguintes prompts estratégicos:
 
 ###  Prompts Testados
-1. Prompt 1 (Exploratório): "Quais são os 10 fundamentos básicos para programar em qualquer linguagem?"
-2. Prompt 2 (Metodológico): "Como funciona o método 5Qs para criar algoritmos do zero?"
-3. Prompt 3 (Aprofundamento):"Explique a diferença prática entre memorizar comandos e desenvolver raciocínio lógico na resolução de problemas."
-
-###  Dica de Ouro
-Dificuldade Encontrada: No início, as respostas focavam muito em sintaxe de linguagens específicas (como JavaScript ou Python).
-
-Solução : Ajustei os prompts forçando a IA a ignorar sintaxes específicas e focar estritamente em pseudocódigo, fluxogramas e na quebra lógica de problemas reais.
+1. Prompt 1 : "Quais são os 10 fundamentos básicos para programar em qualquer linguagem?"
+2. Prompt 2 : "Como funciona o método 5Qs para criar algoritmos do zero?"
+3. Prompt 3 :"Explique a diferença prática entre memorizar comandos e desenvolver raciocínio lógico na resolução de problemas."
 
 ---
 
