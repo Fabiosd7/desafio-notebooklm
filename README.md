@@ -10,18 +10,19 @@ O objetivo deste repositório é consolidar os fundamentos da Lógica de Program
 ---
 
 ##  Curadoria de Fontes
-Foram selecionadas 6 fontes de referência no ensino de tecnologia no Brasil para alimentar o NotebookLM:
-1. **Alura** | Cursos Online de Tecnologia - https://alura.com.br
-2. DevAprender | Curso Lógica de Programação (YouTube)-https://www.youtube.com/watch?v=epf-WQdVis0
-3. DevMedia | Método Aprenda a Programar de Verdade-https://devmedia.com.br
-4. TreinaWeb| Escola online para desenvolvedores-https://treinaweb.com.br
-5. HostGator/Hospedagem de Sites | Artigos e guias técnicos sobre infraestrutura e web - https://hostgator.com.br
-6. Canal Stack/YouTube | Discussões sobre metodologias de estudo em programação - https://www.youtube.com/watch?v=wL3Sy4LwgoQ&t=3s
+Foram selecionadas as fontes de referência para alimentar o NotebookLM:
+1. **Alura** | [O que é lógica de programação e por que ela é importante?](https://alura.com.br)
+2. **HostGator** | [Guia de Lógica de Programação para Iniciantes](https://hostgator.com.br)
+3. **TreinaWeb** | [O que são Algoritmos, Variáveis e Estruturas de Controle?](https://treinaweb.com.br)
+4. **DevMedia** | [Introdução a Algoritmos e Fluxogramas](https://devmedia.com.br)
+5. **DevAprender** | [Curso Lógica de Programação (YouTube)]( https://www.youtube.com/watch?v=epf-WQdVis0)
+6. **Canal Stack/YouTube** | [Discussões sobre metodologias de estudo]( https://www.youtube.com/watch?v=wL3Sy4LwgoQ&t=3s)
+
 
 ---
 
-## Engenharia de Prompts e "Cicatrizes"
-Para extrair o melhor conhecimento do NotebookLM, foram estruturados os seguintes prompts estratégicos:
+## Engenharia de Prompts 
+Buscando extrair o melhor conhecimento do NotebookLM, foram estruturados os seguintes prompts:
 
 ###  Prompts Testados
 1. Prompt 1 : "Quais são os 10 fundamentos básicos para programar em qualquer linguagem?"
@@ -30,7 +31,7 @@ Para extrair o melhor conhecimento do NotebookLM, foram estruturados os seguinte
 
 ---
 
-##  Miniguia de Estudo (Entrega Final)
+##  Miniguia de Estudo 
 
 ###  Resumo Estruturado do Assunto
 A Base Sólida: O sucesso profissional em tecnologia depende mais da habilidade de decompor problemas complexos em pequenas etapas resolvíveis (algoritmos) do que da memorização mecânica de códigos.
